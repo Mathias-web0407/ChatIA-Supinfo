@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat IA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/images/favicon.png">
+</head>
+
+<body>
+
+    <div class="Menu">
+        <button id="reset-chat-button" class="reset-button">
+            Nouvelle Conversation
+        </button>
+    </div>
+    <div class="chat-container">
+        <div class="Button">
+            <button id="bouton" type="submit">Sauvegarder</button>
+        </div>
+        <h1>Chat IA</h1>
+        <div id="chat-messages" class="chat-messages"></div>
+        <form id="chat-form" class="chat-form">
+            <input type="text" id="user-input" placeholder="Posez votre question..." autocomplete="off">
+            <button id="bouton" type="submit">Envoyer</button>
+        </form>
+    </div>
+    <div id="loading-indicator" class="loading-indicator" style="display: none;">
+        En attente de réponse...
+    </div>
+
+    <script src="javascript/api.js" type="module"></script>
+    <div id="loader" class="loader-hidden">
+        <div class="spinner"></div>
+        <p>L'IA est en train d'écrire...</p>
+    </div>
+    <footer>
+        <button id="theme-toggle-button" class="footer-button">
+            Thème Sombre/Clair
+        </button>
+    </footer>
+
+</body>
+
+</html>
